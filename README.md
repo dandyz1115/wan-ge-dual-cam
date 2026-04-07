@@ -173,5 +173,5 @@ MIT License
 
 ## 联系方式
 
-- Email: support@wange.com
-- Website: https://wange.com
+- **Email**: 190647625@qq.com
+- **GitHub**: https://github.com/dandyz1115/wan-ge-dual-cam
